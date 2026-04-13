@@ -1,0 +1,8 @@
+{
+  "BasicAttack": { "igname": "Basic Slash", "damagedealt": 10, "effect": null },
+  "BloodyStab": {
+    "igname": "Blood Stab",
+    "damagedealt": 10,
+    "effect": { "type": "bleed", "value": 2 }
+  }
+}

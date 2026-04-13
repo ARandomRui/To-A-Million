@@ -2,9 +2,10 @@
 import { onMounted, onBeforeUnmount, ref } from 'vue'
 import Sidebar from './components/MainSidebar.vue'
 import Debugview from './views/DebugView.vue'
+import Navbar from './components/NavBar.vue'
 
 const showDebug = ref(false)
-
+// Kitsuneee do remember that maybe we can do something like queue up 10 activities (or however much energy have) each action cause X energies and if the energy are gone a day is gone.
 function handleKeydown(e: KeyboardEvent) {
   if (e.shiftKey && e.key.toLowerCase() === 'd') {
     showDebug.value = !showDebug.value
@@ -19,7 +20,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', handleKeydown))
   <div id="app">
     <Navbar />
     <div class="layout">
-      <Sidebar />
+      <Sidebar v-if="$route.meta.sidebar === 'gambling'" />
       <main class="main-content">
         <router-view />
       </main>
@@ -40,14 +41,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', handleKeydown))
 .layout {
   display: flex;
   flex: 1;
-}
-
-/* Sidebar gets its own width */
-.layout > Sidebar {
-  flex: 0 0 220px;
-  background: #f5f5f5;
-  min-height: 100%;
-  overflow-y: auto;
 }
 
 /* Main content grows */

@@ -1,0 +1,24 @@
+{
+  "start": {
+    "text": "You wake up in a small cabin. Do you leave or stay?",
+    "choices": { "leave": "forest", "stay": "sleep" }
+  },
+  "forest": {
+    "text": "You walk into the forest. A wolf appears!",
+    "choices": { "fight": "victory", "run": "start" }
+  },
+  "sleep": {
+    "text": "You fall asleep forever... The end.",
+    "choices": {}
+  },
+  "victory": {
+    "text": "You defeat the wolf and become a hero!",
+    "choices": {}
+  },
+  "combat-wolf": {
+    "text": "A raging battle ensues!",
+    "combat": "wolf",
+    "_comment": "First enemy encounter. refer to enemy.json for details.",
+    "choices": {}
+  }
+}

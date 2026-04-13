@@ -1,0 +1,7 @@
+{
+  "count": 2,
+  "items": [
+    { "igname": "wolf", "enemyHealth": 30, "enemyAttack": 20, "attackSpeed": 1.2 },
+    { "igname": "two wolves", "enemyHealth": 60, "enemyAttack": 40, "attackSpeed": 1.2 }
+  ]
+}
